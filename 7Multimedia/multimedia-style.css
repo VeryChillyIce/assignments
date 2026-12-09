@@ -5,7 +5,6 @@ a {
 }
 a:hover {
     color: blue;
-    border: 1px dotted black;
 }
 
 .video-container {
